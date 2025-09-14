@@ -6,25 +6,15 @@
     <title>Assembleia de Deus - Ministério Ferraz de Vasconcelos</title>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Montserrat', sans-serif;
-        }
+        /* Reset simples */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
 
-        body {
-            line-height: 1.6;
-            color: #1A1A1A;
-            background-color: #f5f9ff;
-        }
+        body { color: #333; line-height: 1.6; }
 
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
+        a { text-decoration: none; color: inherit; }
 
-        header {
+        /* Cabeçalho / Hero */
+       header {
             background: linear-gradient(to right, #a2d2ff, #ffffff);
             text-align: center;
             padding: 80px 20px 60px;
@@ -43,216 +33,214 @@
             margin: 0 auto 30px;
         }
 
-        .cta-btn {
-            background-color: #f6a828;
+        header img { max-width: 150px; margin-bottom: 20px; }
+
+      
+
+        .btn-cta {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #FFA500;
             color: #fff;
-            padding: 15px 30px;
-            border: none;
-            border-radius: 5px;
-            font-size: 1rem;
-            cursor: pointer;
+            border-radius: 30px;
+            font-weight: 600;
             transition: 0.3s;
         }
 
-        .cta-btn:hover {
-            background-color: #e5941f;
-        }
+        .btn-cta:hover { background: #e59400; }
 
-        section {
-            padding: 60px 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
+        /* Seção Pilares */
+        section.pilares { padding: 80px 20px; text-align: center; background: #f0f8ff; }
 
-        .pilares, .diferenciais, .testemunhos {
-            display: flex;
-            gap: 20px;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
+        section.pilares h2 { font-size: 2rem; margin-bottom: 40px; color: #007BFF; }
 
-        .pilar, .diferencial, .depoimento {
-            background-color: #ffffff;
+        .pilares-container { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; }
+
+        .pilar {
+            background: #fff;
+            padding: 30px;
             border-radius: 10px;
-            padding: 30px 20px;
-            flex: 1 1 300px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            text-align: center;
+            flex: 1 1 250px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: 0.3s;
         }
 
-        .pilar h3, .diferencial h3 {
-            color: #064273;
-            margin-bottom: 15px;
+        .pilar:hover { transform: translateY(-5px); }
+
+        .pilar img { width: 60px; margin-bottom: 20px; }
+
+        .pilar h3 { margin-bottom: 15px; color: #007BFF; }
+
+        /* Seção Horários */
+        section.horarios { padding: 80px 20px; text-align: center; }
+
+        section.horarios h2 { font-size: 2rem; margin-bottom: 40px; color: #007BFF; }
+
+        .horarios-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+
+        .horario {
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            flex: 1 1 220px;
         }
 
-        .pilar p, .diferencial p, .depoimento p {
-            font-size: 0.95rem;
-            color: #333;
+        .horario h4 { color: #007BFF; margin-bottom: 10px; }
+
+        /* Seção Testemunhos */
+        section.testemunhos { padding: 80px 20px; background: #f0f8ff; text-align: center; }
+
+        section.testemunhos h2 { font-size: 2rem; margin-bottom: 40px; color: #007BFF; }
+
+        .testemunhos-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+
+        .testemunho {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 400px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
 
-        .diferencial i {
-            font-size: 2rem;
-            color: #f6a828;
-            margin-bottom: 10px;
-        }
+        .testemunho p { font-style: italic; margin-bottom: 10px; }
 
-        .depoimento {
-            flex: 1 1 400px;
-            text-align: left;
-        }
+        .testemunho span { font-weight: 600; color: #007BFF; }
 
-        .depoimento p {
-            font-style: italic;
-        }
+        /* Seção Contato */
+        section.contato { padding: 80px 20px; text-align: center; }
+
+        section.contato h2 { font-size: 2rem; margin-bottom: 40px; color: #007BFF; }
 
         form {
-            background-color: #ffffff;
-            padding: 40px 20px;
-            border-radius: 10px;
-            max-width: 600px;
+            max-width: 500px;
             margin: 0 auto;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
         }
 
         form input, form textarea {
-            width: 100%;
-            padding: 15px;
-            margin-bottom: 20px;
-            border: 1px solid #ccc;
+            padding: 12px;
             border-radius: 5px;
+            border: 1px solid #ccc;
             font-size: 1rem;
         }
 
         form button {
-            width: 100%;
-            background-color: #064273;
+            padding: 12px;
+            background: #FFA500;
             color: #fff;
             border: none;
-            padding: 15px;
-            border-radius: 5px;
-            font-size: 1rem;
+            border-radius: 30px;
+            font-weight: 600;
             cursor: pointer;
             transition: 0.3s;
         }
 
-        form button:hover {
-            background-color: #053a63;
-        }
+        form button:hover { background: #e59400; }
 
+        /* Rodapé */
         footer {
-            background-color: #064273;
+            background: #007BFF;
             color: #fff;
             padding: 40px 20px;
             text-align: center;
         }
 
-        footer a {
-            color: #f6a828;
-            margin: 0 10px;
-        }
+        footer a { color: #FFD700; margin: 0 10px; font-weight: 600; }
 
+        /* Responsividade */
         @media(max-width:768px){
-            header h1 {
-                font-size: 2rem;
-            }
-
-            .pilares, .diferenciais, .testemunhos {
+            .pilares-container, .horarios-list, .testemunhos-container {
                 flex-direction: column;
+                align-items: center;
             }
 
-            .pilar, .diferencial, .depoimento {
-                flex: 1 1 100%;
-            }
+            header h1 { font-size: 2rem; }
         }
+
     </style>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 </head>
 <body>
 
+    <!-- Hero Section -->
     <header>
+        <img src="logo.jpeg" alt="Logo da Igreja">
         <h1>Uma Família na Fé. Uma Igreja de Adoradores.</h1>
         <p>Venha fazer parte da nossa comunidade. A Assembleia de Deus - Ministério de Ferraz de Vasconcelos está de portas abertas para você e sua família, com mensagens de esperança, adoração e a Palavra de Deus.</p>
-        <button class="cta-btn">Conheça Nossos Cultos</button>
+        <a href="#horarios" class="btn-cta">Conheça Nossos Cultos</a>
     </header>
 
-    <section>
-        <h2 style="text-align:center; margin-bottom:40px; color:#064273;">Nossos Pilares</h2>
-        <div class="pilares">
+    <!-- Seção Pilares -->
+    <section class="pilares">
+        <h2>Nossos Pilares</h2>
+        <div class="pilares-container">
             <div class="pilar">
-                <i class="fas fa-music"></i>
+                <img src="adoracao-icon.png" alt="Adoração e Louvor">
                 <h3>Adoração e Louvor</h3>
                 <p>Nossos cultos são momentos de profunda comunhão e louvor, onde a presença de Deus é o centro. Junte-se a nós para exaltar o nome do Senhor com músicas e orações.</p>
             </div>
             <div class="pilar">
-                <i class="fas fa-book"></i>
+                <img src="palavra-icon.png" alt="Ensino da Palavra">
                 <h3>Ensino da Palavra</h3>
                 <p>Nossa missão é guiar as pessoas no caminho da fé através do estudo da Bíblia. Oferecemos escolas bíblicas dominicais e estudos aprofundados para todas as idades.</p>
             </div>
             <div class="pilar">
-                <i class="fas fa-hand-holding-heart"></i>
+                <img src="comunidade-icon.png" alt="Ação Social e Comunidade">
                 <h3>Ação Social e Comunidade</h3>
                 <p>Acreditamos que a fé se manifesta em ações. Realizamos projetos sociais e oferecemos apoio à nossa comunidade, levando o amor de Cristo por meio de serviços e ajuda ao próximo.</p>
             </div>
         </div>
     </section>
 
-    <section>
-        <h2 style="text-align:center; margin-bottom:40px; color:#064273;">Por que nos Visitar</h2>
-        <div class="diferenciais">
-            <div class="diferencial">
-                <i class="fas fa-lightbulb"></i>
-                <h3>Mensagens Inspiradoras</h3>
-            </div>
-            <div class="diferencial">
-                <i class="fas fa-home"></i>
-                <h3>Ambiente Familiar</h3>
-            </div>
-            <div class="diferencial">
-                <i class="fas fa-praying-hands"></i>
-                <h3>Apoio Espiritual</h3>
-            </div>
-            <div class="diferencial">
-                <i class="fas fa-child"></i>
-                <h3>Ministério Infantil</h3>
-            </div>
-            <div class="diferencial">
-                <i class="fas fa-calendar-alt"></i>
-                <h3>Eventos para a Família</h3>
-            </div>
+    <!-- Seção Horários -->
+    <section class="horarios" id="horarios">
+        <h2>Dias e Horários de Culto</h2>
+        <div class="horarios-list">
+            <div class="horario"><h4>Terça-feira</h4><p>Culto de Ensino às 19:30</p></div>
+            <div class="horario"><h4>Quinta-feira</h4><p>Culto com Círculo de Oração às 19:30</p></div>
+            <div class="horario"><h4>Sexta-feira</h4><p>Consagração às 09:00</p></div>
+            <div class="horario"><h4>Domingo</h4><p>Culto da Família às 18:30</p></div>
+            <div class="horario"><h4>Todo terceiro domingo do mês</h4><p>Culto de Santa Ceia do Senhor às 09:00</p></div>
         </div>
     </section>
 
-    <section>
-        <h2 style="text-align:center; margin-bottom:40px; color:#064273;">Testemunhos</h2>
-        <div class="testemunhos">
-            <div class="depoimento">
+    <!-- Seção Testemunhos -->
+    <section class="testemunhos">
+        <h2>Testemunhos</h2>
+        <div class="testemunhos-container">
+            <div class="testemunho">
                 <p>"Encontrei paz e um verdadeiro lar na Assembleia de Deus. A forma como a Palavra é ensinada me fortaleceu e me ajudou a superar momentos difíceis."</p>
-                <strong>- Ana Lúcia, Membro da Igreja</strong>
+                <span>- Ana Lúcia</span>
             </div>
-            <div class="depoimento">
+            <div class="testemunho">
                 <p>"O Pastor Edson Dantas é uma bênção. Suas mensagens são diretas e cheias de fé. Nossa família se sentiu acolhida desde o primeiro dia."</p>
-                <strong>- Família Rodrigues</strong>
+                <span>- Família Rodrigues</span>
             </div>
         </div>
     </section>
 
-    <section>
-        <h2 style="text-align:center; margin-bottom:40px; color:#064273;">Contato e Localização</h2>
+    <!-- Seção Contato -->
+    <section class="contato">
+        <h2>Contato</h2>
         <form>
             <input type="text" placeholder="Nome Completo" required>
             <input type="email" placeholder="E-mail" required>
             <textarea rows="5" placeholder="Mensagem" required></textarea>
             <button type="submit">Enviar Mensagem</button>
         </form>
-        <p style="text-align:center; margin-top:20px;">Endereço: R. Andréas de Silva, 85 - São Paulo<br>Pastor Responsável: Pastor Edson Dantas</p>
+        <p style="margin-top:20px;">Endereço: R. Andréas de Silva, 85 - São Paulo | Pastor Responsável: Pastor Edson Dantas</p>
     </section>
 
+    <!-- Rodapé -->
     <footer>
         <p>Siga-nos nas redes sociais:</p>
-        <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
-        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
-        <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
-        <p style="margin-top:20px;">E-mail: contato@adferraz.org | Telefone: (11) 99999-9999</p>
+        <p>
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">YouTube</a>
+        </p>
         <p>© 2025 Igreja Assembleia de Deus - Ministério de Ferraz de Vasconcelos. Todos os direitos reservados.</p>
     </footer>
 
