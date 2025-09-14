@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assembleia de Deus - Ministério Ferraz de Vasconcelos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #1A1A1A;
+            background-color: #f5f9ff;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            background: linear-gradient(to right, #a2d2ff, #ffffff);
+            text-align: center;
+            padding: 80px 20px 60px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            color: #064273;
+            margin-bottom: 20px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #064273;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .cta-btn {
+            background-color: #f6a828;
+            color: #fff;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #e5941f;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pilares, .diferenciais, .testemunhos {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .pilar, .diferencial, .depoimento {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 30px 20px;
+            flex: 1 1 300px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .pilar h3, .diferencial h3 {
+            color: #064273;
+            margin-bottom: 15px;
+        }
+
+        .pilar p, .diferencial p, .depoimento p {
+            font-size: 0.95rem;
+            color: #333;
+        }
+
+        .diferencial i {
+            font-size: 2rem;
+            color: #f6a828;
+            margin-bottom: 10px;
+        }
+
+        .depoimento {
+            flex: 1 1 400px;
+            text-align: left;
+        }
+
+        .depoimento p {
+            font-style: italic;
+        }
+
+        form {
+            background-color: #ffffff;
+            padding: 40px 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        form button {
+            width: 100%;
+            background-color: #064273;
+            color: #fff;
+            border: none;
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        form button:hover {
+            background-color: #053a63;
+        }
+
+        footer {
+            background-color: #064273;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #f6a828;
+            margin: 0 10px;
+        }
+
+        @media(max-width:768px){
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .pilares, .diferenciais, .testemunhos {
+                flex-direction: column;
+            }
+
+            .pilar, .diferencial, .depoimento {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+    <header>
+        <h1>Uma Família na Fé. Uma Igreja de Adoradores.</h1>
+        <p>Venha fazer parte da nossa comunidade. A Assembleia de Deus - Ministério de Ferraz de Vasconcelos está de portas abertas para você e sua família, com mensagens de esperança, adoração e a Palavra de Deus.</p>
+        <button class="cta-btn">Conheça Nossos Cultos</button>
+    </header>
+
+    <section>
+        <h2 style="text-align:center; margin-bottom:40px; color:#064273;">Nossos Pilares</h2>
+        <div class="pilares">
+            <div class="pilar">
+                <i class="fas fa-music"></i>
+                <h3>Adoração e Louvor</h3>
+                <p>Nossos cultos são momentos de profunda comunhão e louvor, onde a presença de Deus é o centro. Junte-se a nós para exaltar o nome do Senhor com músicas e orações.</p>
+            </div>
+            <div class="pilar">
+                <i class="fas fa-book"></i>
+                <h3>Ensino da Palavra</h3>
+                <p>Nossa missão é guiar as pessoas no caminho da fé através do estudo da Bíblia. Oferecemos escolas bíblicas dominicais e estudos aprofundados para todas as idades.</p>
+            </div>
+            <div class="pilar">
+                <i class="fas fa-hand-holding-heart"></i>
+                <h3>Ação Social e Comunidade</h3>
+                <p>Acreditamos que a fé se manifesta em ações. Realizamos projetos sociais e oferecemos apoio à nossa comunidade, levando o amor de Cristo por meio de serviços e ajuda ao próximo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 style="text-align:center; margin-bottom:40px; color:#064273;">Por que nos Visitar</h2>
+        <div class="diferenciais">
+            <div class="diferencial">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Mensagens Inspiradoras</h3>
+            </div>
+            <div class="diferencial">
+                <i class="fas fa-home"></i>
+                <h3>Ambiente Familiar</h3>
+            </div>
+            <div class="diferencial">
+                <i class="fas fa-praying-hands"></i>
+                <h3>Apoio Espiritual</h3>
+            </div>
+            <div class="diferencial">
+                <i class="fas fa-child"></i>
+                <h3>Ministério Infantil</h3>
+            </div>
+            <div class="diferencial">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Eventos para a Família</h3>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 style="text-align:center; margin-bottom:40px; color:#064273;">Testemunhos</h2>
+        <div class="testemunhos">
+            <div class="depoimento">
+                <p>"Encontrei paz e um verdadeiro lar na Assembleia de Deus. A forma como a Palavra é ensinada me fortaleceu e me ajudou a superar momentos difíceis."</p>
+                <strong>- Ana Lúcia, Membro da Igreja</strong>
+            </div>
+            <div class="depoimento">
+                <p>"O Pastor Edson Dantas é uma bênção. Suas mensagens são diretas e cheias de fé. Nossa família se sentiu acolhida desde o primeiro dia."</p>
+                <strong>- Família Rodrigues</strong>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 style="text-align:center; margin-bottom:40px; color:#064273;">Contato e Localização</h2>
+        <form>
+            <input type="text" placeholder="Nome Completo" required>
+            <input type="email" placeholder="E-mail" required>
+            <textarea rows="5" placeholder="Mensagem" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+        <p style="text-align:center; margin-top:20px;">Endereço: R. Andréas de Silva, 85 - São Paulo<br>Pastor Responsável: Pastor Edson Dantas</p>
+    </section>
+
+    <footer>
+        <p>Siga-nos nas redes sociais:</p>
+        <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+        <p style="margin-top:20px;">E-mail: contato@adferraz.org | Telefone: (11) 99999-9999</p>
+        <p>© 2025 Igreja Assembleia de Deus - Ministério de Ferraz de Vasconcelos. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
